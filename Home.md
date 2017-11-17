@@ -1,6 +1,6 @@
 Welcome to the fs_test wiki!
 
-U.S. ENERGY-RELATED CARBON DIOXIDE EMISSIONS DECREASED 1.7% IN 2016
+# U.S. ENERGY-RELATED CARBON DIOXIDE EMISSIONS DECREASED 1.7% IN 2016
 
 Energy-related carbon dioxide (CO2) emissions decreased by 89 million metric tons (MMmt), from 5,259 MMmt in 2015 to 5,170 MMmt in 2016. Although real gross domestic product (GDP) increased 1.5% over that period, other factors contributing to energy-related CO2 emissions more than offset the growth in GDP, leading to a 1.7% decline in energy-related CO2.
 
